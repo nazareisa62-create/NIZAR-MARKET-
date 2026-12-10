@@ -1,0 +1,2 @@
+# NIZAR-MARKET-
+NAZAR–MARKET – Global AI
